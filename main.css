@@ -1,0 +1,48 @@
+/* General page styling */
+body {
+    font-family: Arial, sans-serif;
+    margin: 20px;
+    background-color: #111;         /* Dark background */
+    color: #f5f5f5;                 /* Light text */
+}
+/* Make all axis labels and titles white */
+text {
+    fill: white;
+}
+
+
+/* Heading style */
+h1 {
+    color: #c32020;
+    text-align: center;
+}
+
+/* Bar styling (for div-based bar charts, optional) */
+#chart div {
+    border-radius: 4px;
+    transition: background-color 0.3s ease;
+    background-color: steelblue;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.3);
+}
+
+/* Hover effect (optional if using <div> bars instead of <rect>) */
+#chart div:hover {
+    background-color: #4682b4; /* lighter blue */
+}
+
+/* Optional SVG styling (for your D3 bar chart) */
+svg {
+    background-color: #222;
+    border-radius: 8px;
+    padding: 10px;
+}
+
+/* Style for axes text (D3 appends these) */
+.axis text {
+    fill: #f5f5f5;
+}
+
+.axis path,
+.axis line {
+    stroke: #999;
+}
